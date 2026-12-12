@@ -8,9 +8,22 @@ layout: default
 
 Hi, I'm **Lois del Río Somoza**, known online as **TheRedP4nther**. I'm a penetration tester and bug bounty hunter focused on **Web & API security**, especially **access control and authentication flaws**, with hands-on experience in **Active Directory** and **Windows/Linux privilege escalation**.
 
-I'm **OSCP+**, **eJPT** and **PT1** certified. As a verified **[Bugcrowd](https://bugcrowd.com/h/theredp4nther)** researcher, I've had **40+ vulnerabilities validated across 12 programs** (9 public, 3 private), including **Volkswagen, NASA, the U.S. Department of Commerce, the U.S. EPA, Unisys, Linktree and Arlo**. Most of my findings involve broken access control (IDOR/BOLA), authentication bypass, federated identity (OAuth, MSAL, Keycloak) and sensitive data exposure.
+I'm **OSCP+**, **eJPT** and **PT1** certified, with **80+ validated vulnerabilities** across Bugcrowd and Secur0 and **3 published CVEs** as finder.
+
+- **[Bugcrowd](https://bugcrowd.com/h/theredp4nther)**: verified researcher with **40+ vulnerabilities validated across 12 programs** (9 public, 3 private), including **Volkswagen, NASA, the U.S. Department of Commerce, the U.S. EPA, Unisys, Linktree and Arlo**.
+- **Secur0**: **top 15** in the global ranking with **40 validated vulnerabilities**. Winner of **Hackea tu Verano** in the team ranking with ShadowMind, and **3rd** in the individual ranking.
+
+Most of my findings involve broken access control (IDOR/BOLA), authentication bypass, federated identity (OAuth, MSAL, Keycloak) and sensitive data exposure.
 
 I've also solved **200+ [Hack The Box](https://profile.hackthebox.com/profile/019f56fb-aa41-738b-988b-3b1cf4b54f5e) machines** and publish writeups for many of them here.
+
+## CVEs
+
+Published CVEs where I'm credited as finder, coordinated through the Secur0 CNA:
+
+- **[CVE-2026-142541](https://secur0.com/en/cna/cve-list/cve-2026-142541-add-and-commit-git-argument-injection)**: Git argument injection in the add-and-commit GitHub Action that allows a forced overwrite of remote branch history.
+- **[CVE-2026-144938](https://secur0.com/en/cna/cve-list/cve-2026-144938-add-and-commit-unchecked-gitlink-in-git-add)**: Unchecked gitlink in add-and-commit that lets an outside contributor commit a nested Git repository pointing at a commit of their choice.
+- **[CVE-2026-141362](https://secur0.com/en/cna/cve-list/cve-2026-141362-course-ownership-reassignment-thehackerslabs-academy/)**: Mass assignment in The Hackers Labs Academy that lets an instructor reassign course ownership to any account.
 
 ## Projects
 
