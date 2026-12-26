@@ -10,7 +10,7 @@ Hi, I'm **Lois del Río Somoza**, known online as **TheRedP4nther**. I'm a penet
 
 I'm **OSCP+**, **eJPT** and **PT1** certified, with **80+ validated vulnerabilities** across Bugcrowd and Secur0 and **3 published CVEs** as finder.
 
-- **[Bugcrowd](https://bugcrowd.com/h/theredp4nther)**: verified researcher with **40+ vulnerabilities validated across 12 programs** (9 public, 3 private), including **Volkswagen, NASA, the U.S. Department of Commerce, the U.S. EPA, Unisys, Linktree and Arlo**.
+- **[Bugcrowd](https://bugcrowd.com/h/theredp4nther)**: verified researcher with **40+ vulnerabilities validated across 13 programs** (10 public, 3 private), including **Volkswagen, NASA, the U.S. Department of Commerce, the U.S. EPA, Unisys, Linktree and Arlo**.
 - **Secur0**: **top 15** in the global ranking with **40 validated vulnerabilities**. Winner of **Hackea tu Verano** in the team ranking with ShadowMind, and **3rd** in the individual ranking.
 
 Most of my findings involve broken access control (IDOR/BOLA), authentication bypass, federated identity (OAuth, MSAL, Keycloak) and sensitive data exposure.
